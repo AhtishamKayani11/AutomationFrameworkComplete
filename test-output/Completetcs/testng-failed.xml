@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Completetcs]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="registerUserTC1.RegisterUser">
+        <methods>
+          <include name="verifyHomePage"/>
+          <include name="setUp"/>
+          <include name="deleteRegisteredAccount"/>
+          <include name="tearDown"/>
+          <include name="registerNewUser"/>
+          <include name="verifySignupPage"/>
+          <include name="loginUser"/>
+        </methods>
+      </class> <!-- registerUserTC1.RegisterUser -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Completetcs] -->

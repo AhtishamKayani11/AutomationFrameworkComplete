@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="13" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T14:40:10 PKT" name="Suite" finished-at="2025-12-01T14:45:42 PKT" duration-ms="331616">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T14:40:10 PKT" name="Test" finished-at="2025-12-01T14:45:42 PKT" duration-ms="331616">
+      <class name="com.automationexercise.Tests.HomeTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:10 PKT" name="setUp" finished-at="2025-12-01T14:40:18 PKT" duration-ms="7437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:18 PKT" name="testSetup" finished-at="2025-12-01T14:40:18 PKT" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="contactUsForm()[pri:6, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:18 PKT" name="contactUsForm" description="Contact Us Form" finished-at="2025-12-01T14:40:22 PKT" duration-ms="4513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactUsForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:22 PKT" name="tearDown" finished-at="2025-12-01T14:40:23 PKT" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:23 PKT" name="setUp" finished-at="2025-12-01T14:40:28 PKT" duration-ms="5848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:28 PKT" name="testSetup" finished-at="2025-12-01T14:40:28 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="verifyTestCasesPage()[pri:7, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:28 PKT" name="verifyTestCasesPage" description="Verify Test Cases Page" finished-at="2025-12-01T14:40:31 PKT" duration-ms="2603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTestCasesPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:31 PKT" name="tearDown" finished-at="2025-12-01T14:40:31 PKT" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:31 PKT" name="setUp" finished-at="2025-12-01T14:40:40 PKT" duration-ms="8486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:40 PKT" name="testSetup" finished-at="2025-12-01T14:40:40 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="verifySubscriptionOnHomePage()[pri:10, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:40 PKT" name="verifySubscriptionOnHomePage" description="Verify Subscription in home page" finished-at="2025-12-01T14:40:40 PKT" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubscriptionOnHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.HomeTests@2d3379b4]" started-at="2025-12-01T14:40:40 PKT" name="tearDown" finished-at="2025-12-01T14:40:40 PKT" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.Tests.HomeTests -->
+      <class name="com.automationexercise.Tests.ProductsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:40 PKT" name="setUp" finished-at="2025-12-01T14:40:43 PKT" duration-ms="2217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:43 PKT" name="testSetup" finished-at="2025-12-01T14:40:43 PKT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="verifyAllProductsAndDetailPage()[pri:8, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:43 PKT" name="verifyAllProductsAndDetailPage" description="Verify All Products and product detail page" finished-at="2025-12-01T14:40:52 PKT" duration-ms="9640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllProductsAndDetailPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:52 PKT" name="tearDown" finished-at="2025-12-01T14:40:52 PKT" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:52 PKT" name="setUp" finished-at="2025-12-01T14:40:59 PKT" duration-ms="6094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:59 PKT" name="testSetup" finished-at="2025-12-01T14:40:59 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="searchProduct()[pri:9, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:40:59 PKT" name="searchProduct" description="Search Product" finished-at="2025-12-01T14:41:06 PKT" duration-ms="7708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.ProductsTests@1d296da]" started-at="2025-12-01T14:41:06 PKT" name="tearDown" finished-at="2025-12-01T14:41:07 PKT" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.Tests.ProductsTests -->
+      <class name="com.automationexercise.Tests.UserAccountTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:07 PKT" name="setUp" finished-at="2025-12-01T14:41:15 PKT" duration-ms="8599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:15 PKT" name="testSetup" finished-at="2025-12-01T14:41:15 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="registrationOfUser()[pri:1, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:15 PKT" name="registrationOfUser" description="Verify Registration of User" finished-at="2025-12-01T14:41:29 PKT" duration-ms="13683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationOfUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:29 PKT" name="tearDown" finished-at="2025-12-01T14:41:29 PKT" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:29 PKT" name="setUp" finished-at="2025-12-01T14:41:35 PKT" duration-ms="5518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:35 PKT" name="testSetup" finished-at="2025-12-01T14:41:35 PKT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="loginAfterRegistration()[pri:2, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:35 PKT" name="loginAfterRegistration" description="Verify login after registration" finished-at="2025-12-01T14:41:51 PKT" duration-ms="16602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAfterRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:51 PKT" name="tearDown" finished-at="2025-12-01T14:41:51 PKT" duration-ms="248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:51 PKT" name="setUp" finished-at="2025-12-01T14:41:59 PKT" duration-ms="7336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoggedIn()[pri:3, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:59 PKT" name="invalidLoggedIn" description="Verify Logged-In with invalid credentials" finished-at="2025-12-01T14:42:03 PKT" duration-ms="4267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoggedIn -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:41:59 PKT" name="testSetup" finished-at="2025-12-01T14:41:59 PKT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:03 PKT" name="tearDown" finished-at="2025-12-01T14:42:03 PKT" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:03 PKT" name="setUp" finished-at="2025-12-01T14:42:15 PKT" duration-ms="11513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:15 PKT" name="testSetup" finished-at="2025-12-01T14:42:15 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="logoutOfLoggedInUser()[pri:4, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:15 PKT" name="logoutOfLoggedInUser" description="Verify logout functionality" finished-at="2025-12-01T14:42:31 PKT" duration-ms="16277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOfLoggedInUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:31 PKT" name="tearDown" finished-at="2025-12-01T14:42:31 PKT" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:31 PKT" name="setUp" finished-at="2025-12-01T14:42:37 PKT" duration-ms="5718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:37 PKT" name="testSetup" finished-at="2025-12-01T14:42:37 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="registrationWithExistingEmailFails()[pri:5, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:37 PKT" name="registrationWithExistingEmailFails" description="Verify registration with an existing email" finished-at="2025-12-01T14:42:54 PKT" duration-ms="16867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationWithExistingEmailFails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.UserAccountTests@2b4bac49]" started-at="2025-12-01T14:42:54 PKT" name="tearDown" finished-at="2025-12-01T14:42:54 PKT" duration-ms="369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.Tests.UserAccountTests -->
+      <class name="com.automationexercise.Tests.CartPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:42:54 PKT" name="setUp" finished-at="2025-12-01T14:43:00 PKT" duration-ms="5830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:00 PKT" name="testSetup" finished-at="2025-12-01T14:43:00 PKT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="verifySubscriptionOnCartPage()[pri:11, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:00 PKT" name="verifySubscriptionOnCartPage" description="Verify Subscription in Cart page" finished-at="2025-12-01T14:43:05 PKT" duration-ms="5155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubscriptionOnCartPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:05 PKT" name="tearDown" finished-at="2025-12-01T14:43:06 PKT" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:06 PKT" name="setUp" finished-at="2025-12-01T14:43:12 PKT" duration-ms="6491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:12 PKT" name="testSetup" finished-at="2025-12-01T14:43:12 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="addProductsInCart()[pri:12, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:12 PKT" name="addProductsInCart" description="Add Products in Cart and verify their presence" finished-at="2025-12-01T14:43:24 PKT" duration-ms="11572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductsInCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:24 PKT" name="tearDown" finished-at="2025-12-01T14:43:24 PKT" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:24 PKT" name="setUp" finished-at="2025-12-01T14:43:30 PKT" duration-ms="6400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:30 PKT" name="testSetup" finished-at="2025-12-01T14:43:30 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="verifyProductDetailsInCart()[pri:13, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:30 PKT" name="verifyProductDetailsInCart" description="Verify Product price and quantity" finished-at="2025-12-01T14:43:40 PKT" duration-ms="9972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetailsInCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CartPageTest@3571b748]" started-at="2025-12-01T14:43:40 PKT" name="tearDown" finished-at="2025-12-01T14:43:41 PKT" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.Tests.CartPageTest -->
+      <class name="com.automationexercise.Tests.CheckoutTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:43:41 PKT" name="setUp" finished-at="2025-12-01T14:43:47 PKT" duration-ms="5854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:43:47 PKT" name="testSetup" finished-at="2025-12-01T14:43:47 PKT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="placeOrderRegisterWhileCheckout()[pri:14, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:43:47 PKT" name="placeOrderRegisterWhileCheckout" description="Place Order: Register while Checkout" finished-at="2025-12-01T14:44:08 PKT" duration-ms="21606" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64942}, goog:processID: 24188, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64942/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 975d7775c579e30455f6ae1d8113e907]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64942}, goog:processID: 24188, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64942/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 975d7775c579e30455f6ae1d8113e907
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+at com.automationexercise.Tests.CheckoutTests.placeOrderRegisterWhileCheckout(CheckoutTests.java:34)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderRegisterWhileCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:08 PKT" name="tearDown" finished-at="2025-12-01T14:44:09 PKT" duration-ms="438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:09 PKT" name="setUp" finished-at="2025-12-01T14:44:17 PKT" duration-ms="8420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="placeOrderRegisterBeforeCheckout()[pri:15, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:17 PKT" name="placeOrderRegisterBeforeCheckout" description="Place Order: Register before Checkout" finished-at="2025-12-01T14:44:53 PKT" duration-ms="35891" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60154}, goog:processID: 24364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60154/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 67e39ca2abe424b409d23138ec7f2943]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60154}, goog:processID: 24364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60154/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 67e39ca2abe424b409d23138ec7f2943
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+at com.automationexercise.Tests.CheckoutTests.placeOrderRegisterBeforeCheckout(CheckoutTests.java:67)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderRegisterBeforeCheckout -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:17 PKT" name="testSetup" finished-at="2025-12-01T14:44:17 PKT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:53 PKT" name="tearDown" finished-at="2025-12-01T14:44:53 PKT" duration-ms="373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:53 PKT" name="setUp" finished-at="2025-12-01T14:44:59 PKT" duration-ms="5792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="testSetup()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:59 PKT" name="testSetup" finished-at="2025-12-01T14:44:59 PKT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetup -->
+        <test-method signature="placeOrderLoginBeforeCheckout()[pri:16, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:44:59 PKT" name="placeOrderLoginBeforeCheckout" description="Place Order: Login before Checkout" finished-at="2025-12-01T14:45:42 PKT" duration-ms="42425" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65161}, goog:processID: 20696, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65161/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 72a610596bdda8e64ed5ffadbec11600]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()='View Cart'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65161}, goog:processID: 20696, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65161/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 72a610596bdda8e64ed5ffadbec11600
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+at com.automationexercise.Tests.CheckoutTests.placeOrderLoginBeforeCheckout(CheckoutTests.java:93)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderLoginBeforeCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.Tests.CheckoutTests@484970b0]" started-at="2025-12-01T14:45:42 PKT" name="tearDown" finished-at="2025-12-01T14:45:42 PKT" duration-ms="443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.Tests.CheckoutTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

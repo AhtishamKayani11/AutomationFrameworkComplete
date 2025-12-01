@@ -1,0 +1,66 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">13</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">331,616</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">com.automationexercise.Tests.CheckoutTests</td><td><a href="#m0">placeOrderLoginBeforeCheckout</a></td><td rowspan="1">1764582299645</td><td rowspan="1">42425</td></tr><tr class="failedeven"><td><a href="#m1">placeOrderRegisterBeforeCheckout</a></td><td rowspan="1">1764582257585</td><td rowspan="1">35891</td></tr><tr class="failedeven"><td><a href="#m2">placeOrderRegisterWhileCheckout</a></td><td rowspan="1">1764582227115</td><td rowspan="1">21606</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.automationexercise.Tests.CartPageTest</td><td><a href="#m3">addProductsInCart</a></td><td rowspan="1">1764582192657</td><td rowspan="1">11572</td></tr><tr class="passedeven"><td><a href="#m4">verifyProductDetailsInCart</a></td><td rowspan="1">1764582210946</td><td rowspan="1">9972</td></tr><tr class="passedeven"><td><a href="#m5">verifySubscriptionOnCartPage</a></td><td rowspan="1">1764582180653</td><td rowspan="1">5155</td></tr><tr class="passedodd"><td rowspan="3">com.automationexercise.Tests.HomeTests</td><td><a href="#m6">contactUsForm</a></td><td rowspan="1">1764582018369</td><td rowspan="1">4513</td></tr><tr class="passedodd"><td><a href="#m7">verifySubscriptionOnHomePage</a></td><td rowspan="1">1764582040318</td><td rowspan="1">380</td></tr><tr class="passedodd"><td><a href="#m8">verifyTestCasesPage</a></td><td rowspan="1">1764582028977</td><td rowspan="1">2603</td></tr><tr class="passedeven"><td rowspan="2">com.automationexercise.Tests.ProductsTests</td><td><a href="#m9">searchProduct</a></td><td rowspan="1">1764582059071</td><td rowspan="1">7708</td></tr><tr class="passedeven"><td><a href="#m10">verifyAllProductsAndDetailPage</a></td><td rowspan="1">1764582043103</td><td rowspan="1">9640</td></tr><tr class="passedodd"><td rowspan="5">com.automationexercise.Tests.UserAccountTests</td><td><a href="#m11">invalidLoggedIn</a></td><td rowspan="1">1764582119238</td><td rowspan="1">4267</td></tr><tr class="passedodd"><td><a href="#m12">loginAfterRegistration</a></td><td rowspan="1">1764582095051</td><td rowspan="1">16602</td></tr><tr class="passedodd"><td><a href="#m13">logoutOfLoggedInUser</a></td><td rowspan="1">1764582135267</td><td rowspan="1">16277</td></tr><tr class="passedodd"><td><a href="#m14">registrationOfUser</a></td><td rowspan="1">1764582075609</td><td rowspan="1">13683</td></tr><tr class="passedodd"><td><a href="#m15">registrationWithExistingEmailFails</a></td><td rowspan="1">1764582157582</td><td rowspan="1">16867</td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">com.automationexercise.Tests.CheckoutTests#placeOrderLoginBeforeCheckout</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()=&apos;View Cart&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.9.1&apos;, revision: &apos;eb2032df7f&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.5&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65161}, goog:processID: 20696, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65161/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 72a610596bdda8e64ed5ffadbec11600
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+	at com.automationexercise.Tests.CheckoutTests.placeOrderLoginBeforeCheckout(CheckoutTests.java:93)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.automationexercise.Tests.CheckoutTests#placeOrderRegisterBeforeCheckout</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()=&apos;View Cart&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.9.1&apos;, revision: &apos;eb2032df7f&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.5&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60154}, goog:processID: 24364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60154/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 67e39ca2abe424b409d23138ec7f2943
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+	at com.automationexercise.Tests.CheckoutTests.placeOrderRegisterBeforeCheckout(CheckoutTests.java:67)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.automationexercise.Tests.CheckoutTests#placeOrderRegisterWhileCheckout</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //u[text()=&apos;View Cart&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.9.1&apos;, revision: &apos;eb2032df7f&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.5&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ahka\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64942}, goog:processID: 24188, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64942/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 975d7775c579e30455f6ae1d8113e907
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at com.automationexercise.Pages.ProductsPage.clickViewCart(ProductsPage.java:73)
+	at com.automationexercise.Tests.CheckoutTests.placeOrderRegisterWhileCheckout(CheckoutTests.java:34)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.automationexercise.Tests.CartPageTest#addProductsInCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.automationexercise.Tests.CartPageTest#verifyProductDetailsInCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.automationexercise.Tests.CartPageTest#verifySubscriptionOnCartPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.automationexercise.Tests.HomeTests#contactUsForm</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.automationexercise.Tests.HomeTests#verifySubscriptionOnHomePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.automationexercise.Tests.HomeTests#verifyTestCasesPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.automationexercise.Tests.ProductsTests#searchProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.automationexercise.Tests.ProductsTests#verifyAllProductsAndDetailPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.automationexercise.Tests.UserAccountTests#invalidLoggedIn</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.automationexercise.Tests.UserAccountTests#loginAfterRegistration</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.automationexercise.Tests.UserAccountTests#logoutOfLoggedInUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.automationexercise.Tests.UserAccountTests#registrationOfUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.automationexercise.Tests.UserAccountTests#registrationWithExistingEmailFails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
